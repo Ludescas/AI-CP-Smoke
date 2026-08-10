@@ -1,0 +1,7 @@
+version: 1
+project:
+  name: "AI-CP-Smoke"
+  root: "."
+  base_branch: "main"
+instructions: []
+skills_directory: ".ai-skills"
